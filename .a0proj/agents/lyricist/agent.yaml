@@ -42,7 +42,7 @@ default_tools_disabled:
   - plugin:wgnr_task_manager:todo_tool
 skills_enabled:
   - suno-prompt-compatibility-spec
-model_preset: Default Coding and Reasoning
+model_preset: Default
 avatar:
   kind: color
   value: '#D4AF37'

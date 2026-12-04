@@ -43,7 +43,7 @@ default_tools_disabled:
 skills_enabled:
   - suno-integration
   - distrokid-delivery
-model_preset: Fast Sub-Agent Inference
+model_preset: Default
 avatar:
   kind: color
   value: '#6EA8DB'

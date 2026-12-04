@@ -60,7 +60,7 @@ default_tools_disabled:
 - plugin:wgnr_task_manager:todo_tool
 skills_enabled:
 - velvut-sonic-identity
-model_preset: Default Coding and Reasoning
+model_preset: Default
 main_model: zai_coding/glm-5.1
 avatar:
   kind: image

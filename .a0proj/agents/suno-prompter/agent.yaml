@@ -44,7 +44,7 @@ skills_enabled:
   - suno-prompt-compatibility-spec
   - suno-integration
   - distrokid-delivery
-model_preset: Default Coding and Reasoning
+model_preset: Default
 avatar:
   kind: color
   value: '#D4AF37'

@@ -50,7 +50,7 @@ default_tools_disabled:
 skills_enabled:
 - suno-integration
 - rosters-and-catalog-reconciliation
-model_preset: Default Coding and Reasoning
+model_preset: Default
 avatar:
   kind: image
   value: assets/avatar.webp

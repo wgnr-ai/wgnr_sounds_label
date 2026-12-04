@@ -46,7 +46,7 @@ default_tools_disabled:
 - plugin:file_guard:file_guard_restore
 - plugin:wgnr_task_manager:todo_tool
 skills_enabled: []
-model_preset: Default Coding and Reasoning
+model_preset: Default
 avatar:
   kind: image
   value: assets/avatar.webp

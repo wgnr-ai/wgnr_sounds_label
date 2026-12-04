@@ -42,7 +42,7 @@ default_tools_disabled:
 skills_enabled:
   - beg-catalog-metadata
   - ascap-publishing
-model_preset: Fast Sub-Agent Inference
+model_preset: Default
 avatar:
   kind: color
   value: '#6EA8DB'

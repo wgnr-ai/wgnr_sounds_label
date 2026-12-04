@@ -25,47 +25,47 @@ Project-scoped agent profiles for the WGNR Sounds Record Label project — the 1
 
 ## Project Orchestrator (Captain)
 
-| Slug | Title | Model tier | Preset |
-|---|---|---|---|
-| `wgnr-sounds-captain` | WGNR Sounds Captain (project orchestrator) | judgment | Default Coding and Reasoning |
+| Slug | Title | Model tier |
+|---|---|---|
+| `wgnr-sounds-captain` | WGNR Sounds Captain (project orchestrator) | judgment |
 
 The Captain auto-selects for new chats in this project via `.a0proj/default_agent.json` (`{"agent": "wgnr-sounds-captain"}`), per the canonical pattern at `/a0/usr/projects/wgnr_ai_sysop/docs/designs/2026-08-18-project-default-agent.md`. The Captain delegates execution to the 10 department agents and activates the 5 label-specific skills per PRD §7.
 
 ## Department Roster (10 canonical, per PRD §7)
 
-| Slug | Title | Model tier | Preset |
-|---|---|---|---|
-| `ar` | A&R (Artist & Repertoire) | judgment | Default Coding and Reasoning |
-| `marketing` | Marketing & Promotion | judgment | Default Coding and Reasoning |
-| `distribution` | Distribution & Digital Strategy | execution | Fast Sub-Agent Inference |
-| `publicity` | Publicity / PR | judgment | Default Coding and Reasoning |
-| `legal` | Legal & Business Affairs | precision | Default Coding and Reasoning |
-| `royalties` | Royalties & Finance | execution | Fast Sub-Agent Inference |
-| `studio` | Studio (Recording & Engineering) | execution | Fast Sub-Agent Inference |
-| `artist-relations` | Artist Relations | judgment | Default Coding and Reasoning |
-| `sync` | Sync Licensing | execution | Fast Sub-Agent Inference |
-| `operations` | Operations / Label Management | judgment | Default Coding and Reasoning |
-| `mix-engineer` | Mixing Engineer | execution | Fast Sub-Agent Inference |
-| `master-engineer` | Mastering Engineer | execution | Fast Sub-Agent Inference |
-| `producer` | Producer | judgment | Default Coding and Reasoning |
+| Slug | Title | Model tier |
+|---|---|---|
+| `ar` | A&R (Artist & Repertoire) | judgment |
+| `marketing` | Marketing & Promotion | judgment |
+| `distribution` | Distribution & Digital Strategy | execution |
+| `publicity` | Publicity / PR | judgment |
+| `legal` | Legal & Business Affairs | precision |
+| `royalties` | Royalties & Finance | execution |
+| `studio` | Studio (Recording & Engineering) | execution |
+| `artist-relations` | Artist Relations | judgment |
+| `sync` | Sync Licensing | execution |
+| `operations` | Operations / Label Management | judgment |
+| `mix-engineer` | Mixing Engineer | execution |
+| `master-engineer` | Mastering Engineer | execution |
+| `producer` | Producer | judgment |
 
 ## Creative Production Layer (v3.0.0)
 
-| Slug | Title | Model tier | Preset | Parent dept (subfunction) |
-|---|---|---|---|---|
-| `song-architect` | Song Architect (Song Concept & Blueprint) | judgment | Default Coding and Reasoning | A&R (song-concept) |
-| `lyricist` | Lyricist (Song Lyrics) | judgment | Default Coding and Reasoning | Studio (creative-writing) |
-| `suno-prompter` | Suno Prompter (Suno Export) | judgment | Default Coding and Reasoning | Distribution & Digital Strategy (Suno export) |
+| Slug | Title | Model tier | Parent dept (subfunction) |
+|---|---|---|---|
+| `song-architect` | Song Architect (Song Concept & Blueprint) | judgment | A&R (song-concept) |
+| `lyricist` | Lyricist (Song Lyrics) | judgment | Studio (creative-writing) |
+| `suno-prompter` | Suno Prompter (Suno Export) | judgment | Distribution & Digital Strategy (Suno export) |
 
 The 3 creative agents are NOT label departments — they form a separate **Creative Production Layer** that operates upstream of the label's release pipeline. Workflow: `song-architect` (blueprint) → `lyricist` (lyrics) → `suno-prompter` (Suno-ready prompts). The `suno-prompt-compatibility-spec` skill is the canonical Suno format reference for `suno-prompter` (mandatory before emission). Cross-reference: PRD §13 (Creative Song-Production Layer, v3.0.0).
 
 ## Visual Production Layer (v4.0.0)
 
-| Slug | Title | Model tier | Preset | Parent dept (subfunction) |
-|---|---|---|---|---|
-| `video-director` | Video Director (Treatment & Vision) | judgment | Default Coding and Reasoning | Marketing & Promotion (visual-creative) |
-| `video-engineer` | Video Engineer (ComfyUI Pipeline) | precision | Default Coding and Reasoning | Studio (video-engineering) |
-| `video-coordinator` | Video Coordinator (Render Ops & Delivery) | execution | Fast Sub-Agent Inference | Operations / Label Management (render-ops) |
+| Slug | Title | Model tier | Parent dept (subfunction) |
+|---|---|---|---|
+| `video-director` | Video Director (Treatment & Vision) | judgment | Marketing & Promotion (visual-creative) |
+| `video-engineer` | Video Engineer (ComfyUI Pipeline) | precision | Studio (video-engineering) |
+| `video-coordinator` | Video Coordinator (Render Ops & Delivery) | execution | Operations / Label Management (render-ops) |
 
 The 3 video agents form a separate **Visual Production Layer** (NOT an 11th department), parallel to the Creative Production Layer. It consumes finished songs upstream and hands packaged video assets to Marketing & Promotion and Distribution & Digital Strategy downstream. Hard rules binding on all three: the **Draft-First gate** (hi-res render cycles FORBIDDEN until a low-res motion-vector preview is manually confirmed by the Principal), the **Velvut Visual Constitution** (per-artist, enforced via the `velvut-visual-constitution` skill), and the **cloud prohibition** (Runway et al. permanently out of scope — Principal direction 2026-09-06). Pipeline runbook: `comfyui-video-pipeline` skill (ComfyUI at `/Users/wgnr/AI/comfyui/`, open-weights models on Apple Silicon MPS, ffmpeg finishing). Cross-reference: `prds/PRD-wgnr-sounds-video-production.md` §4/§7 (Visual Production Layer, v4.0.0). First deliverable: Velvut "Is This How It Ends?" music video (107 BPM, 4/4 — tempo superseded per Principal ruling 2026-09-14; 148 historical).
 
@@ -95,7 +95,7 @@ The 3 video agents form a separate **Visual Production Layer** (NOT an 11th depa
 ## Conventions
 
 - The wgnr-sounds-captain profile mirrors the structure at `/a0/usr/projects/wgnr_ai_sysop/.a0proj/agents/sysop-captain/` (agent.yaml + prompts/agent.system.main.specifics.md + plugins/_model_config/ + assets/avatar.webp). Department agent profiles mirror the structure at `/a0/usr/projects/wgnr_ai_sysop/.a0proj/agents/wgnr-project-dev/` (agent.yaml + _context.md + prompts/ + plugins/).
-- Model preset is canonical from `/a0/usr/projects/wgnr_ai_sysop/.a0proj/knowledge/model_presets_v1.csv`. See each agent's `_context.md` for tier rationale and any deviation notes.
+- Seat choice is canonical from each agent's `plugins/_model_config/config.json`; the engine behind a seat lives in `usr/plugins/_model_config/presets.yaml` and the current tier-to-seat mapping is the AI-stack reference table (Model Mapping → WGNR Sounds Label). No preset name is recorded here, so a changed engine cannot leave a stale claim.
 - All agents inherit the WGNR Sounds brand rule (shared-until-dedicated), the RouteNote sole-distributor contract, and the multi-genre / eclectic discipline.
 
 ## Verification

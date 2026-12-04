@@ -65,7 +65,7 @@ default_tools_disabled:
 - plugin:wgnr_task_manager:todo_tool
 skills_enabled:
 - loudness-conformance
-model_preset: Fast Sub-Agent Inference
+model_preset: Default
 main_model: cerebras/gpt-oss-120b
 avatar:
   kind: image

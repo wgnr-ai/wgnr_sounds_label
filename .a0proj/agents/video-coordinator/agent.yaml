@@ -42,7 +42,7 @@ default_tools_disabled:
   - plugin:wgnr_task_manager:todo_tool
 skills_enabled:
   - comfyui-video-pipeline
-model_preset: Fast Sub-Agent Inference
+model_preset: Default
 avatar:
   kind: color
   value: '#2A2D32'

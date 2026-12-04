@@ -5,6 +5,19 @@ All notable changes to the WGNR Sounds Record Label project are documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] — 2026-12-04
+
+### Added
+- **Velvut catalog fully documented (Principal session, 2026-12-03/04):** all 18 vault lyric files now carry `tempo`, `key`, `time_signature` and `facts_source` frontmatter — 17 complete, `bad` carries 4/4 only (Principal left BPM and key blank). New song **My Badge** added (148 BPM, A#m, 4/4; controls Weirdness 50% / Style Influence 43% / Audio Influence 51% / Variety Off / Max Mode On). Songbook expanded 9 → 16 catalog rows + 2 piano ballads = 18, matching the file count exactly.
+- **`velvut-songbook.md` Key and Time sig. columns** — both tables now carry them as explicit fields per the standing rule, populated from live frontmatter rather than transcribed.
+
+### Changed
+- **Principal-wins ruling on song facts (2026-12-03):** when Suno Studio readings conflict with older documented values, the Principal's reading governs because he recreated several songs in Suno. Applied to six tempo conflicts and one key change. **Is This How It Ends? key changed Am → A#m**, superseding the 2026-09-14 "do not reopen" ear ruling; the prior value is retained in `key_prior_superseded` on the file so the history is not erased.
+- **Songbook factual corrections:** Is This How It Ends? was recorded as `Fm (unresolved)` contradicting the Principal's 2026-09-14 Am ruling — corrected; "All songs `status: draft`, `album: TBD`" was false (two are `final`, one has a named album) — corrected; stale lyric-file count corrected twice as files were added.
+
+### Fixed
+- **MIDI cleaning pipeline defect (2026-12-03):** `velvut_midi_clean.py` used file-level drum detection, which ghost-purged 1,373 percussion hits from a mixed-channel `Risers.mid` (42% note loss). Fixed to per-note channel-9 exemption. 24/24 stems of "Lying Too" re-cleaned and verified: 30,022 → 27,737 notes, originals byte-identical, tempo maps preserved.
+
 ## [Unreleased] — 2026-11-08
 
 ### Added
