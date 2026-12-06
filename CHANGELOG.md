@@ -5,6 +5,12 @@ All notable changes to the WGNR Sounds Record Label project are documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] — 2026-12-05
+
+### Added
+- **Velvut preset-index pilot (2026-12-05):** `docs/2026-12-05-velvut-preset-index-pilot-its-a-new-day.md` — flat build-card table (plugin / start-from / adjustments / how-to-play) for "It's A New Day?" Layer 2 saw bass (G#m, 4/4, 150 BPM canonical; 145 Style-Notes conflict flagged). Preset names deliberately UNCONFIRMED pending Principal audition — no invented names per the GarageBand guide's naming discipline. Rebuilt once after Principal feedback: the initial structured index was "very hard to follow"; flat table format now the standard for these cards.
+- **Sound-matching research (2026-12-04/05):** verified no tool matches a preset to reference audio (real gap); DDSP-VST (Magenta) is the only verified reference-audio-to-timbre compass (AU-vs-VST format UNVERIFIED — GarageBand needs AU); ACE-Step 1.5 verified features (Reference Audio Input, Repaint & Edit, Track Separation, Multi-Track, Vocal2BGM) — no full song-to-song mode; Jammable is the only purpose-built song-to-song cover found (commercial terms undocumented). Session memory `sZdzWSNWTA` carries the full findings.
+
 ## [Unreleased] — 2026-12-04
 
 ### Added
