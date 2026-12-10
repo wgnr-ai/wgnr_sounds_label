@@ -5,6 +5,20 @@ All notable changes to the WGNR Sounds Record Label project are documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] — 2026-12-10
+
+### Changed
+- **DOX sweep (2026-12-10):** 26 defects corrected across the 5 top-level contracts. Root `AGENTS.md`: retired the stale `v1.2 Scope Boundary` (which forbade scaffolding `agents/`/`skills/` that have existed since v2) in favour of `Current Build State`; corrected the wOS-wiring claim (wired at `.a0proj/instructions/00-wgnr-ai-os.md`, not a v2 deliverable); corrected "departments are NOT agent profiles" (20 profiles are registered); Hierarchy listed 3 contracts when 8 exist; Child DOX Index was missing 4 entries; PRD cited as v1.2 (is v3.0). `.a0proj/agents/AGENTS.md`: Child DOX Index 18 → 20 rows (`master-engineer` and `producer` were unindexed); the 3 Studio engineering roles were buried in the department table — split into their own section; Captain row claimed 5 label-specific skills (there are 10). `.a0proj/skills/AGENTS.md`: verification claimed 10 directories when 12 existed. `prds/AGENTS.md`: label PRD cited v1.1 (is v3.0), video PRD cited "v1.1.1 draft" (is v1.2.0 CANCELLED), "agent profiles deferred to v2". `docs/AGENTS.md`: "currently empty at v1" when 27 markdown files exist; index missing `brand-assets/` and `mailbox/`.
+- **Visual Production Layer resolved as dormant (2026-12-10):** the governing PRD carries status CANCELLED (v1.2.0, 2026-09-15). No artifact under `docs/video-pipeline/velvut/` has been modified since 2026-09-15 18:05, confirming the layer is not an active workstream. The 3 video profiles and 2 video skills stay registered as dormant scaffold; revival requires an explicit Principal order plus a PRD status change. Documented in root `AGENTS.md` and both layer tables.
+- **wOS spec version pin** `.a0proj/.wos-version` 0.11 → 0.12, matching the ratified spec now injected via `00-wgnr-ai-os.md`.
+
+### Removed
+- **21 ad-hoc backup files** deleted (15 git-tracked, 6 untracked): `.pre-unified-presets.bak`, `.bak-remap-20261109`, `agents.json.corrupt.bak`, `AGENTS.md.bak-pre-preset-refresh-20261116`. All were superseded copies; the tracked ones remain recoverable from git history. `.gitignore` now covers `*.bak`, `*.bak-*`, `*.pre-*.bak` so they do not re-accumulate.
+- **`.a0proj/skills/humanizer/`** removed — it held one symlink and no `SKILL.md`, so it was never a skill. The calibration asset it pointed to (`/a0/usr/plugins/wgnr_ai_os/assets/voice_calibration_wagner.md`) is untouched and remains available to the plugin-level humanizer skill.
+
+### Added
+- **`.a0proj/instructions/12-wgnr-execution-silence.md`** brought under version control — it was already active in the prompt but untracked.
+
 ## [Unreleased] — 2026-12-05
 
 ### Added

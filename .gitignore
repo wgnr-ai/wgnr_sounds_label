@@ -25,6 +25,11 @@ venv/
 # Redundant project metadata (content lives in .a0proj/instructions/ and prompt_includes/)
 .a0proj/project.json
 
+# Backup files (ad-hoc pre-change copies; git history is the real backup)
+*.bak
+*.bak-*
+*.pre-*.bak
+
 # Logs and secrets
 *.log
 **/secrets.env

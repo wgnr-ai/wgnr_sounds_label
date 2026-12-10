@@ -83,7 +83,7 @@ A persistent dropbox for project-relevant files that survive across sessions. Wh
 
 The v1.2 skeleton boundary is closed. The project now carries the full operational stack: the PRD at v3.0, 20 agent profiles under `.a0proj/agents/`, 10 label-specific skills under `.a0proj/skills/`, the wOS instruction set in `.a0proj/instructions/`, the knowledge base at `.a0proj/knowledge/`, and the brand-asset scaffold at `docs/brand-assets/`.
 
-**Open item — Visual Production Layer status.** `prds/PRD-wgnr-sounds-video-production.md` carries status **CANCELLED** (v1.2.0, 2026-09-15 Principal decision, assets archived), while the 3 video agent profiles and 2 video skills remain scaffolded and documented as active in `.a0proj/agents/AGENTS.md`. This conflict is unresolved pending a Principal ruling.
+**Visual Production Layer — dormant.** `prds/PRD-wgnr-sounds-video-production.md` carries status **CANCELLED** (v1.2.0, 2026-09-15 Principal decision, assets archived). The 3 video agent profiles and 2 video skills remain registered as dormant scaffold; no video-pipeline artifact has been modified since 2026-09-15. Resolved 2026-12-10: the PRD status governs, the layer is not an active workstream, and revival requires an explicit Principal order plus a PRD status change.
 
 ## Brand Identity (Shared-Until-Dedicated Rule)
 

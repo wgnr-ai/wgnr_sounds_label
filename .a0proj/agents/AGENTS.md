@@ -66,7 +66,9 @@ The 3 Studio engineering roles are NOT label departments — they are Studio sub
 
 The 3 creative agents are NOT label departments — they form a separate **Creative Production Layer** that operates upstream of the label's release pipeline. Workflow: `song-architect` (blueprint) → `lyricist` (lyrics) → `suno-prompter` (Suno-ready prompts). The `suno-prompt-compatibility-spec` skill is the canonical Suno format reference for `suno-prompter` (mandatory before emission). Cross-reference: PRD §13 (Creative Song-Production Layer, v3.0.0).
 
-## Visual Production Layer (v4.0.0)
+## Visual Production Layer (v4.0.0) — DORMANT SCAFFOLD
+
+**Status: dormant.** The governing PRD (`prds/PRD-wgnr-sounds-video-production.md`) carries status **CANCELLED** (v1.2.0, 2026-09-15, Principal decision; assets archived). No artifact under `docs/video-pipeline/velvut/` has been modified since 2026-09-15 18:05 — verified 2026-12-10. The 3 profiles and 2 skills below remain registered and dispatchable but are **not an active workstream**; nothing in this layer should be scheduled or advanced without an explicit Principal revival order. If revived, the PRD status must be changed first.
 
 | Slug | Title | Model tier | Parent dept (subfunction) |
 |---|---|---|---|
