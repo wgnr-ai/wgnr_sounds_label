@@ -47,5 +47,5 @@ Project-scoped skills for the WGNR Sounds Record Label project — the 10 label-
 
 ## Verification
 
-- `ls .a0proj/skills/` returns 10 directories (suno-integration, distrokid-delivery, beg-catalog-metadata, ascap-publishing, rosters-and-catalog-reconciliation, velvut-visual-constitution, comfyui-video-pipeline, stem-mix-protocol, suno-prompt-compatibility-spec, loudness-conformance).
+- `ls .a0proj/skills/` returns 10 skill directories, each containing `SKILL.md` (suno-integration, distrokid-delivery, beg-catalog-metadata, ascap-publishing, rosters-and-catalog-reconciliation, velvut-visual-constitution, comfyui-video-pipeline, stem-mix-protocol, suno-prompt-compatibility-spec, loudness-conformance). Any additional non-skill directory under `.a0proj/skills/` (e.g. `humanizer/`, which holds only a symlinked calibration asset and no `SKILL.md`) is not counted as a skill.
 - Each SKILL.md has YAML frontmatter (name, description, trigger_phrases) and a body with Purpose, canonical matrix/pipeline, and References.

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Human-facing documentation hub for the WGNR Sounds Record Label project — governance, design notes, runbooks, and changelog. Currently empty at v1; v2 will populate as departments come online and operational patterns emerge.
+Human-facing documentation hub for the WGNR Sounds Record Label project — governance, design notes, runbooks, build guides, and changelog. Holds the operative per-song and per-artist working documents (Suno conversion prompts, mix/master briefs, harness traces, bio drafts, preset pilots).
 
 ## Ownership
 
@@ -14,7 +14,7 @@ Human-facing documentation hub for the WGNR Sounds Record Label project — gove
 
 v1 shipped empty. As of 2026-09-13 the directory hosts its first operational tree: `video-pipeline/velvut/` — Velvut MIDI-driven audio-reactive ComfyUI pipeline artifacts (video-engineer). See the child AGENTS.md in that tree for its binding contracts (Draft-First gate, Visual Constitution C1–C10, fact-gated repo URLs).
 
-## What will go here in v2
+## Document families
 
 - **Brand governance** — rules for how WGNR Sounds brand assets are used in label artifacts (extends the PRD's shared-until-dedicated brand-guide rule documented in §4).
 - **Department runbooks** — operational procedures per department once each domain is staffed.
@@ -38,3 +38,5 @@ v1 shipped empty. As of 2026-09-13 the directory hosts its first operational tre
 | Path | Scope |
 |---|---|
 | `video-pipeline/velvut/` | Velvut MIDI-driven audio-reactive ComfyUI pipeline artifacts + child AGENTS.md (added 2026-09-13) |
+| `brand-assets/` | WGNR Sounds logo assets + shared-until-dedicated brand-guide rule + child AGENTS.md |
+| `mailbox/` | Principal handoff dropbox — durable cross-session file context |

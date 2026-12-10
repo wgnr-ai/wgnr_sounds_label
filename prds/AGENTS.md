@@ -18,7 +18,7 @@ Product Requirements Documents for the WGNR Sounds Record Label project. Each PR
 - Status lifecycle: Draft → Approved → In-Build → Shipped → Archived.
 - Every change to a shipped feature requires a new PRD version (do not rewrite history; append a new version section).
 - Cross-references between PRDs use relative paths from `/a0/usr/projects/wgnr_sounds_label/`.
-- Departments appear in PRDs as **functional domains**, not agent profiles. Agent profile scaffolding is a separate activity (deferred to v2).
+- Departments appear in PRDs as **functional domains**; the agent profiles that realize them live under `.a0proj/agents/` and are indexed in `.a0proj/agents/AGENTS.md`.
 
 ## v1.2 Brand Framing
 
@@ -49,5 +49,5 @@ WGNR Sounds is a **division of wgnr.ai** (parent-child relationship). The PRD re
 
 | Path | Scope |
 |---|---|
-| `PRD-wgnr-sounds-label.md` | v1.1 foundation PRD — label identity (division-of-WGNR framing), operating model, 10 canonical departments, per-artist Suno role matrix, RouteNote distribution pipeline, WGNR Sounds Music Publishing sub-entity, active roster + BEG historical catalog, release lifecycle, open questions |
-| `PRD-wgnr-sounds-video-production.md` | v1.1.1 draft — Visual Production Layer: 3 video agents (`video-director`, `video-engineer`, `video-coordinator`) + 2 skills; local ComfyUI/open-weights pipeline on Mac Studio MPS; Velvut Visual Constitution; Draft-First render gating; first deliverable Velvut "Is This How It Ends?" music video (track re-bind 2026-09-13; tempo AUTHORITATIVE 107 BPM per Principal ruling 2026-09-14; 148 historical) |
+| `PRD-wgnr-sounds-label.md` | v3.0 PRD — label identity (division-of-WGNR framing), operating model, 10 canonical departments, per-artist Suno role matrix, RouteNote distribution pipeline, WGNR Sounds Music Publishing sub-entity, active roster + BEG historical catalog, release lifecycle, open questions |
+| `PRD-wgnr-sounds-video-production.md` | v1.2.0 — **CANCELLED 2026-09-15 (Principal decision; assets archived, recoverable)** — Visual Production Layer: 3 video agents (`video-director`, `video-engineer`, `video-coordinator`) + 2 skills; local ComfyUI/open-weights pipeline on Mac Studio MPS; Velvut Visual Constitution; Draft-First render gating; first deliverable Velvut "Is This How It Ends?" music video (track re-bind 2026-09-13; tempo AUTHORITATIVE 107 BPM per Principal ruling 2026-09-14; 148 historical) |

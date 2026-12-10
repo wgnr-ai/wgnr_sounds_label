@@ -45,9 +45,16 @@ The Captain auto-selects for new chats in this project via `.a0proj/default_agen
 | `artist-relations` | Artist Relations | judgment |
 | `sync` | Sync Licensing | execution |
 | `operations` | Operations / Label Management | judgment |
+
+## Studio Engineering Roles (Studio subfunctions)
+
+| Slug | Title | Model tier |
+|---|---|---|
 | `mix-engineer` | Mixing Engineer | execution |
 | `master-engineer` | Mastering Engineer | execution |
 | `producer` | Producer | judgment |
+
+The 3 Studio engineering roles are NOT label departments — they are Studio subfunctions with hard, non-overlapping mandates. `producer` sets creative direction and adjudicates mix/master disputes (escalate-only authority; cannot override a mastering rejection); `mix-engineer` mixes stems into a mixdown and may not master; `master-engineer` masters and holds an absolute rejection right over a mixdown but may never re-mix. Cross-reference: `docs/2026-10-30-brief-mix-master-producer-agents.md`.
 
 ## Creative Production Layer (v3.0.0)
 
@@ -73,7 +80,7 @@ The 3 video agents form a separate **Visual Production Layer** (NOT an 11th depa
 
 | Path | Scope |
 |---|---|
-| `.a0proj/agents/wgnr-sounds-captain/` | WGNR Sounds Captain — project orchestrator. Coordinates the 10 label departments and 5 label-specific skills per PRD §7. Auto-selected for new chats via `.a0proj/default_agent.json`. |
+| `.a0proj/agents/wgnr-sounds-captain/` | WGNR Sounds Captain — project orchestrator. Coordinates the 10 label departments, the 3 Studio engineering roles, the 3-agent Creative Production Layer, and the 10 label-specific skills per PRD §7. Auto-selected for new chats via `.a0proj/default_agent.json`. |
 | `.a0proj/agents/ar/` | A&R (Artist & Repertoire) — Find, sign, and develop artists. The creative taste-making function of the label. |
 | `.a0proj/agents/marketing/` | Marketing & Promotion — Build and execute the go-to-market plan for each release. Make listeners care. |
 | `.a0proj/agents/distribution/` | Distribution & Digital Strategy — Get the music onto every relevant DSP on the right date with the right metadata. The sole integration point is RouteNote (sole distributor since 2026-11; DistroKid was distributor 2023–2026). |
@@ -85,6 +92,8 @@ The 3 video agents form a separate **Visual Production Layer** (NOT an 11th depa
 | `.a0proj/agents/sync/` | Sync Licensing — Place the label's catalog in film, TV, advertising, and video games. Adjacent-revenue engine. Aspirational — no active sync pitching today; activates if a publishing-administration partnership is signed. |
 | `.a0proj/agents/operations/` | Operations / Label Management — The glue. Owns inter-department workflow, the release calendar, the budget envelope, and the reporting cadence. |
 | `.a0proj/agents/mix-engineer/` | Mixing Engineer — Captures and finishes music for the human-recorded pipeline only (Velvut + Wágner). AI-generated releases bypass Studio and source masters directly from Suno. Mixing Engineer handles gain staging, bus architecture, stereo field (panning and depth), EQ, compression, gating, sidechain dynamics, modulation, reverb/delay sends, saturation, automation. Creative placement: what sits where in the stereo field and why. Delivers a mixdown (24-bit WAV) plus a mix report documenting panning placement, at least one sidechain, at least one gate, reverb sends, measurements taken, and what was deliberately left alone. |
+| `.a0proj/agents/master-engineer/` | Mastering Engineer — Studio subfunction. Mixdown in, master out. Runs the §9.2 stop-condition gate before rendering; holds absolute authority to REJECT a mixdown with named defects and may never re-mix. States integrated LUFS, true peak (dBTP), and LRA before delivery. Delivery target: -14 LUFS integrated, -1.0 dBTP true peak, LRA 6–10 LU. Skill: `loudness-conformance`. |
+| `.a0proj/agents/producer/` | Producer — Studio subfunction. Creative direction and dispute adjudication between mix and master. Sets arrangement and sonic intent before a mix begins; operates neither chain. Escalate-only authority: may not override a mastering rejection; escalates to `wgnr-sounds-captain`. |
 | `.a0proj/agents/song-architect/` | Song Architect — Creative Production Layer (v3.0.0). Develops the song idea — concept, structure, arrangement, genre/mood/tempo blueprint. Per-artist Suno role pre-check (PRD §5.4) is mandatory in every blueprint. Upstream of `lyricist` and `suno-prompter`. Department affiliation: A&R (song-concept subfunction). |
 | `.a0proj/agents/lyricist/` | Lyricist — Creative Production Layer (v3.0.0). Writes finished song lyrics as a complete deliverable for the WGNR Sounds roster. Multi-genre fluency; structural awareness (verse/pre-chorus/chorus/hook/bridge/outro); metadata header. Department affiliation: Studio (creative-writing subfunction). |
 | `.a0proj/agents/suno-prompter/` | Suno Prompter — Creative Production Layer (v3.0.0). Translates the song blueprint + finished lyrics into verified Suno-compatible prompts. Per-artist Suno role (PRD §5.4) determines 100% AI vs Suno-assist prompt structure. Skill: `suno-prompt-compatibility-spec` is mandatory before emission. Department affiliation: Distribution & Digital Strategy (Suno export subfunction). |
