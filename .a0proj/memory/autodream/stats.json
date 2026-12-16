@@ -1,20 +1,20 @@
 {
   "tracking_since": "2026-12-14T18:55:29.232269+00:00",
-  "failed_dreams": 1,
-  "model_calls": 1,
-  "input_tokens": 5202,
+  "failed_dreams": 2,
+  "model_calls": 2,
+  "input_tokens": 10404,
   "output_tokens": 0,
-  "duration_seconds": 0.7,
+  "duration_seconds": 1.35,
   "removed_memories": 0,
   "last_run": {
-    "started_at": "2026-12-14T18:55:29.232269+00:00",
+    "started_at": "2026-12-16T17:57:27.872732+00:00",
     "status": "failed",
     "model_calls": 1,
     "input_tokens": 5202,
     "output_tokens": 0,
     "sessions": 24,
     "removed_memories": 0,
-    "finished_at": "2026-12-14T18:55:29.927925+00:00",
-    "duration_seconds": 0.7
+    "finished_at": "2026-12-16T17:57:28.519667+00:00",
+    "duration_seconds": 0.65
   }
 }
